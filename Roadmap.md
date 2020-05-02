@@ -1,0 +1,40 @@
+ - [x] Authentication
+ - [x] Settings page (Path to templates, sync folder, )
+ - [x] About page
+ - [x] List all folders and files
+ - [x] Delete file
+ - [x] Open collection (all files of collection with one click)
+ - [x] Async backend to keep fronted reactive
+ - [x] Check and show if files are our of sync
+ - [x] Download file (zip)
+ - [x] Download notebook as pdf
+ - [x] Download annotated pdf
+ - [x] Download epub (without annotations)
+ - [x] Download epub (with annotations as pdf)
+ - [x] Upload pdf file
+ - [x] Upload epub file
+ - [x] Show download progress bar
+ - [x] Better rendering for highlighter
+ - [x] Use multiple threads to download and render documents (speed up)
+ - [x] Show sync state also on collection level
+ - [x] Show icon while uploading a file
+ - [x] Backup annotated files
+ - [x] Alphabetic order of collections and documents in tree
+ - [x] Make RemaPy offline ready (readonly)
+ - [x] Delete local if doc is not available on remarkable 
+ - [x] Copy and past a webpage (upload as pdf)
+ - [x] Render only pages with annotations
+ - [x] Toggle bookmark
+ - [ ] Let the user select annotation colors
+ - [ ] Show bookmark
+ - [ ] Upload folder / multiple files recursively
+ - [ ] Filter / Search documents or folders
+ - [ ] Rename
+ - [ ] Create new
+ - [ ] Move
+ - [ ] Better error handling
+ - [ ] Better logging
+ - [ ] Refactoring and cleanup
+ - [ ] Zotero sync
+ - [ ] SSH access: Change background image of remarkable
+ - [ ] OCR; Search in documents text and handwritten notes
