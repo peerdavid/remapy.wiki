@@ -25,8 +25,8 @@
  - [x] Copy and past a webpage (upload as pdf)
  - [x] Render only pages with annotations
  - [x] Toggle bookmark
- - [ ] Let the user select annotation colors
- - [ ] Show bookmark
+ - [x] Show bookmark
+ - [ ] Select color via layer names
  - [ ] Upload folder / multiple files recursively
  - [ ] Filter / Search documents or folders
  - [ ] Rename
