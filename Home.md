@@ -2,7 +2,7 @@
 
 Here you can find some important topics related to RemaPy:
 
-1. [Install guide](https://github.com/peerdavid/remapy/wiki/Install)
+1. [How to install](https://github.com/peerdavid/remapy/wiki/Install)
 2. [Architecture](https://github.com/peerdavid/remapy/wiki/Architecture)
 3. [FAQ](https://github.com/peerdavid/remapy/wiki/FAQ)
 4. [Roadmap](https://github.com/peerdavid/remapy/wiki/Roadmap)
