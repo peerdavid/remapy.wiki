@@ -26,7 +26,7 @@
  - [x] Render only pages with annotations
  - [x] Toggle bookmark
  - [x] Show bookmark
- - [ ] Select color via layer names
+ - [x] Select color via layer names
  - [ ] Upload folder / multiple files recursively
  - [ ] Filter / Search documents or folders
  - [ ] Rename
