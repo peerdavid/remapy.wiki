@@ -1,4 +1,3 @@
-# How to setup / install RemaPy
 First of all ensure that python3 (>= 3.6) and pip3 is installed.
 
 ## Linux
