@@ -1,3 +1,5 @@
+# Roadmap
+
  - [x] Authentication
  - [x] Settings page (Path to templates, sync folder, )
  - [x] About page
