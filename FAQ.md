@@ -8,7 +8,9 @@ I use the remarkable mainly to read and annotate papers or to write notes. There
 Feel free to write an issue or even better improve the renderer (```models/render.py```) 
 . Any help is welcome :) <br />
 
-**Why are converted webpages sometimes only "terms of use" page?** <br />
+**Why are converted webpages sometimes only the "terms of use" page?** <br />
 This is currently a restriction and until now I had not really a good idea 
-how I can *generally* overcome this problem i.e. convert the webpage to 
-a pdf after the terms of use is accepted by RemaPy. Any idea to solve this problem is welcome :) <br />
+how I can *generally* overcome this problem: How to convert the webpage to 
+a pdf after the terms of use is accepted by RemaPy. I set some cookies 
+to true that are often used by webpages (see `file_explorer.py`) but I can not 
+ensure to find all possible cookies that must be set... <br />
