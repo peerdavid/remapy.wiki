@@ -1,4 +1,4 @@
-# V1.0
+# Release 1
 
  - [x] Authentication
  - [x] Settings page (Path to templates, sync folder, )
