@@ -29,8 +29,8 @@
  - [x] Toggle bookmark
  - [x] Show bookmark
  - [x] Select color via layer names
- - [ ] Filter / Search documents or folder names
- - [ ] Search also in layer names etc. (~tagging)
+ - [x] Filter documents or folder names
+ - [x] Filter also bookmarked items only
  - [ ] Upload folder / multiple files recursively
  - [ ] Rename
  - [ ] Create new
@@ -40,6 +40,7 @@
  - [ ] Refactoring and cleanup
 
 # Next releases
+ - [ ] Allow tagging of documents via layer names -> filter for layer names
  - [ ] Let user select if connection via ssh or cloud or both (file sync, change background etc.)
  - [ ] Zotero sync
  - [ ] In depth search: Search in documents and handwritten notes (ocr)
