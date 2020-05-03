@@ -41,7 +41,7 @@
  - [ ] Make all features windows compatible
  - [ ] Create installer (linux & windows)
 
-# Next releases
+# Next release
  - [ ] Allow tagging of documents via layer names -> filter for layer names
  - [ ] Let user select if connection via ssh or cloud or both (file sync, change background etc.)
  - [ ] Zotero sync
