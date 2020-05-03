@@ -1,3 +1,5 @@
+# V1.0
+
  - [x] Authentication
  - [x] Settings page (Path to templates, sync folder, )
  - [x] About page
@@ -27,14 +29,16 @@
  - [x] Toggle bookmark
  - [x] Show bookmark
  - [x] Select color via layer names
- - [ ] Upload folder / multiple files recursively
  - [ ] Filter / Search documents or folders
+ - [ ] Upload folder / multiple files recursively
  - [ ] Rename
  - [ ] Create new
  - [ ] Move
  - [ ] Better error handling
  - [ ] Better logging
  - [ ] Refactoring and cleanup
+
+# Next releases
+ - [ ] Let user select if connection via ssh or cloud or both (file sync, change background etc.)
  - [ ] Zotero sync
- - [ ] SSH access: Change background image of remarkable
  - [ ] OCR; Search in documents text and handwritten notes
