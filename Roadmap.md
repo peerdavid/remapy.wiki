@@ -31,10 +31,10 @@
  - [x] Select color via layer names
  - [x] Filter documents or folder names
  - [x] Filter also bookmarked items only
- - [ ] Upload folder / multiple files recursively
- - [ ] Rename
+ - [x] Rename
  - [ ] Create new
  - [ ] Move
+ - [ ] Upload folder / multiple files recursively
  - [ ] Better error handling
  - [ ] Better logging
  - [ ] Refactoring and cleanup
