@@ -38,6 +38,8 @@
  - [ ] Better error handling
  - [ ] Better logging
  - [ ] Refactoring and cleanup
+ - [ ] Make all features windows compatible
+ - [ ] Create installer (linux & windows)
 
 # Next releases
  - [ ] Allow tagging of documents via layer names -> filter for layer names
