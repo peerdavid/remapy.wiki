@@ -15,5 +15,5 @@ a pdf after the terms of use is accepted by RemaPy. I set some cookies
 to true that are often used by webpages (see `file_explorer.py`) but I can not 
 ensure to find all possible cookies that must be set... <br />
 
-**I get an error message "import tkinter as tk ModuleNotFoundError"**
-Tkinter should be installed with python3, if the error `import tkinter as tk ModuleNotFoundError: No module named 'tkinter'` is shown please follow [http://www.greenteapress.com/thinkpython/swampy/install.html](http://www.greenteapress.com/thinkpython/swampy/install.html) to install tkinter
+**How to fix "import tkinter as tk ModuleNotFoundError"?**
+This package *should* be installed together with python3, if the error `import tkinter as tk ModuleNotFoundError: No module named 'tkinter'` is shown install this package with `sudo apt-get install python python3-tk`
