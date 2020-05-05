@@ -1,4 +1,4 @@
-First of all ensure that python3 (>= 3.6) and pip3 is installed.
+First of all ensure that python3 (>= 3.6), pip3 and tkinter is installed.
 
 ## Linux
 Clone this repository to a local folder. To install all 
