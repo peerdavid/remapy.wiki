@@ -32,6 +32,7 @@
  - [x] Filter documents or folder names
  - [x] Filter also bookmarked items only
  - [x] Rename
+ - [ ] Show icon while URL is converted to PDF
  - [ ] Create new
  - [ ] Move
  - [ ] Upload folder / multiple files recursively
