@@ -32,7 +32,7 @@
  - [x] Filter documents or folder names
  - [x] Filter also bookmarked items only
  - [x] Rename
- - [ ] Implement "open layers" "[(Reddit Discussion)](https://www.reddit.com/r/RemarkableTablet/comments/gghyp5/alternative_pdf_notetaking_readers/fq1i4bk?utm_source=share&utm_medium=web2x)"
+ - [ ] Implement open layers only [(Reddit Discussion)](https://www.reddit.com/r/RemarkableTablet/comments/gghyp5/alternative_pdf_notetaking_readers/fq1i4bk?utm_source=share&utm_medium=web2x)
  - [ ] Show icon while URL is converted to PDF
  - [ ] Create new
  - [ ] Move
