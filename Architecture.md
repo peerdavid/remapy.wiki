@@ -1,5 +1,5 @@
 ## Overview
-The architecture of RemaPy consists of three layers as shown in the overview
+The three layer architecture of RemaPy is shown below:
 ![](https://github.com/peerdavid/remapy/raw/master/doc/architecture.png)
 
 ## Gui 
