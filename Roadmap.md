@@ -40,8 +40,8 @@
  - [ ] Better error handling
  - [ ] Better logging
  - [ ] Refactoring and cleanup
- - [ ] Make all features windows compatible
- - [ ] Create installer (linux & windows)
+ - [ ] Make all features compatible for windows, linux and mac. See also [#10](https://github.com/peerdavid/remapy/issues/10)
+ - [ ] Create installer
 
 # Next release
  - [ ] Allow tagging of documents via layer names -> filter for layer names
