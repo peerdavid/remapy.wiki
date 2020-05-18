@@ -40,7 +40,7 @@
  - [ ] Better error handling
  - [ ] Better logging
  - [ ] Refactoring and cleanup
- - [ ] Make all features compatible for windows, linux and mac. See also [#10](https://github.com/peerdavid/remapy/issues/10)
+ - [ ] Make all features compatible for windows, linux and mac. See also [#4](https://github.com/peerdavid/remapy/issues/4), [#10](https://github.com/peerdavid/remapy/issues/10)
  - [ ] Create installer
 
 # Next release
