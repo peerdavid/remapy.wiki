@@ -33,6 +33,7 @@
  - [x] Filter also bookmarked items only
  - [x] Rename
  - [ ] Implement open layers only [(Reddit Discussion)](https://www.reddit.com/r/RemarkableTablet/comments/gghyp5/alternative_pdf_notetaking_readers/fq1i4bk?utm_source=share&utm_medium=web2x)
+ - [ ] Make all features compatible for windows, linux and mac. See also [#4](https://github.com/peerdavid/remapy/issues/4), [#10](https://github.com/peerdavid/remapy/issues/10)
  - [ ] Show icon while URL is converted to PDF
  - [ ] Create new
  - [ ] Move
@@ -40,7 +41,6 @@
  - [ ] Better error handling
  - [ ] Better logging
  - [ ] Refactoring and cleanup
- - [ ] Make all features compatible for windows, linux and mac. See also [#4](https://github.com/peerdavid/remapy/issues/4), [#10](https://github.com/peerdavid/remapy/issues/10)
  - [ ] Create installer
 
 # Next release
