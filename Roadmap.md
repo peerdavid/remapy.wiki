@@ -36,7 +36,7 @@
  - [x] Show icon while URL is converted to PDF
  - [x] Set marker for new documents to fineliner
  - [ ] Implement open layers only [(Reddit Discussion)](https://www.reddit.com/r/RemarkableTablet/comments/gghyp5/alternative_pdf_notetaking_readers/fq1i4bk?utm_source=share&utm_medium=web2x)
- - [ ] Move
+ - [ ] Move documents or collections
  - [ ] Better error handling
  - [ ] Better logging
  - [ ] Refactoring and cleanup
