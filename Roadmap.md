@@ -41,8 +41,7 @@
  - [ ] Better error handling
  - [ ] Better logging
  - [ ] Refactoring and cleanup
- - [ ] Make all features compatible with windows, linux and mac. See also [#4](https://github.com/peerdavid/remapy/issues/4), [#10](https://github.com/peerdavid/remapy/issues/10)
- - [ ] Create installer
+ - [x] Make all features compatible with windows, linux. See also [#4](https://github.com/peerdavid/remapy/issues/4), [#10](https://github.com/peerdavid/remapy/issues/10)
 
 # Next release
  - [ ] Allow tagging of documents via layer names -> filter for layer names
