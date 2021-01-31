@@ -1,7 +1,7 @@
 **How to fix "import tkinter as tk ModuleNotFoundError"?** <br />
 This package *should* be installed together with python3, if the error `import tkinter as tk ModuleNotFoundError: No module named 'tkinter'` is shown install this package with `sudo apt-get install python python3-tk` <br />
 
-** How to fix "ImportError: cannot import name 'ImageTk' from 'PIL'" <br />
+** How to fix "ImportError: cannot import name 'ImageTk' from 'PIL'"** <br />
 Execute ```apt-get install python3-pil.imagetk``
 
 **Why look annotations different?**<br />
