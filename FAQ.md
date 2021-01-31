@@ -2,7 +2,7 @@
 This package *should* be installed together with python3, if the error `import tkinter as tk ModuleNotFoundError: No module named 'tkinter'` is shown install this package with `sudo apt-get install python python3-tk` <br />
 
 **How to fix "ImportError: cannot import name ImageTk from PIL"? <br />**
-Execute ```apt-get install python3-pil.imagetk``
+Execute ```apt-get install python3-pil.imagetk```
 
 **Why look annotations different?**<br />
 RemaPy uses a custom rendering engine for annotations. Implementing this really nice rendering as it's done by the reMarkable tablet and the official clients is lots of work and therefore I only implemented some basics (pen width, tilt, and pressure is somehow considered). Feel free to improve the renderer (```models/render.py```) 
